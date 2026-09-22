@@ -122,7 +122,7 @@ template.innerHTML = `
       <img class="link__img" src="../images/header/cv.png" alt="conradjparker" title="Download CV (PDF)" />
     </a>
   </div>  
-  <div class="header__item header__title">Software Developer</div>
+  <div class="header__item header__title">Tech Lead &amp; Solutions Architect</div>
   <div class="header__links">
     <a class="header__link" href="https://github.com/ConradParker">
       <img class="link__img" src="../images/github.png" alt="Github" title="Github Profile" />
